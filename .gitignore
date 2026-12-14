@@ -221,3 +221,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Pretrained ML models
+models/
+*.task
+
+# Training datasets
+*.npz
+
+# Python cache
+__pycache__/
